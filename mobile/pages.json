@@ -1,0 +1,98 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "我的工单",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/tickets/list",
+      "style": {
+        "navigationBarTitleText": "工单列表",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/tickets/detail",
+      "style": {
+        "navigationBarTitleText": "工单详情",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/tickets/create",
+      "style": {
+        "navigationBarTitleText": "创建工单"
+      }
+    },
+    {
+      "path": "pages/kanban/index",
+      "style": {
+        "navigationBarTitleText": "看板"
+      }
+    },
+    {
+      "path": "pages/notifications/index",
+      "style": {
+        "navigationBarTitleText": "通知中心",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "个人中心"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "工单管理平台",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F5F6FA",
+    "app-plus": {
+      "titleNView": false
+    }
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#1890FF",
+    "borderStyle": "black",
+    "backgroundColor": "#FFFFFF",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "我的工单",
+        "iconPath": "static/tab-home.png",
+        "selectedIconPath": "static/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/tickets/list",
+        "text": "工单列表",
+        "iconPath": "static/tab-list.png",
+        "selectedIconPath": "static/tab-list-active.png"
+      },
+      {
+        "pagePath": "pages/notifications/index",
+        "text": "通知",
+        "iconPath": "static/tab-notify.png",
+        "selectedIconPath": "static/tab-notify-active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/tab-mine.png",
+        "selectedIconPath": "static/tab-mine-active.png"
+      }
+    ]
+  }
+}

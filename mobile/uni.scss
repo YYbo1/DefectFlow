@@ -1,0 +1,59 @@
+/* 主题色 */
+$primary-color: #1890FF;
+$primary-light: #E6F7FF;
+$success-color: #52C41A;
+$warning-color: #FAAD14;
+$error-color: #FF4D4F;
+$info-color: #1890FF;
+
+/* 文字颜色 */
+$text-primary: #333333;
+$text-secondary: #666666;
+$text-placeholder: #999999;
+$text-disabled: #CCCCCC;
+$text-white: #FFFFFF;
+
+/* 背景色 */
+$bg-page: #F5F6FA;
+$bg-card: #FFFFFF;
+$bg-grey: #F0F0F0;
+
+/* 边框 */
+$border-color: #E8E8E8;
+$border-radius-sm: 8rpx;
+$border-radius-md: 12rpx;
+$border-radius-lg: 16rpx;
+$border-radius-xl: 24rpx;
+
+/* 间距 */
+$spacing-xs: 8rpx;
+$spacing-sm: 16rpx;
+$spacing-md: 24rpx;
+$spacing-lg: 32rpx;
+$spacing-xl: 48rpx;
+
+/* 字体大小 */
+$font-xs: 22rpx;
+$font-sm: 24rpx;
+$font-md: 28rpx;
+$font-lg: 32rpx;
+$font-xl: 36rpx;
+$font-xxl: 44rpx;
+
+/* 阴影 */
+$shadow-sm: 0 2rpx 8rpx rgba(0, 0, 0, 0.06);
+$shadow-md: 0 4rpx 16rpx rgba(0, 0, 0, 0.1);
+$shadow-lg: 0 8rpx 32rpx rgba(0, 0, 0, 0.12);
+
+/* 状态颜色 */
+$status-open: #1890FF;
+$status-processing: #722ED1;
+$status-pending: #FAAD14;
+$status-resolved: #52C41A;
+$status-closed: #999999;
+
+/* 优先级颜色 */
+$priority-critical: #FF4D4F;
+$priority-high: #FA8C16;
+$priority-medium: #FAAD14;
+$priority-low: #52C41A;

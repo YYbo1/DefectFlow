@@ -1,0 +1,36 @@
+# Web 框架
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+
+# 数据库
+sqlalchemy[asyncio]>=2.0.30
+asyncpg>=0.29.0
+alembic>=1.13.0
+
+# 数据校验 & 配置
+pydantic>=2.7.0
+pydantic-settings>=2.3.0
+
+# 缓存
+redis>=5.0.0
+
+# 异步任务队列
+celery>=5.4.0
+
+# 认证
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.9
+
+# HTTP 客户端
+httpx>=0.27.0
+
+# 腾讯云 COS
+tencentcloud-sdk-python-cos>=3.0.0
+cos-python-sdk-v5>=1.9.30
+
+# 邮件
+emails>=0.6
+
+# 工具
+python-dotenv>=1.0.0
